@@ -16,6 +16,10 @@ const GALLERIES = {
             {
                 title: 'DUFC VS NAAS | 2026 | COLLEGE PARK',
                 file: 'galleries/26-27/NaasCP.json'    
+            }, 
+            {
+                title: 'DUFC VS BARNHALL | 2026 | COLLEGE PARK', 
+                file: 'galleries/26-27/BarnhallCP.json'
             }
         ]
     },
